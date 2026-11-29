@@ -1,9 +1,9 @@
 {
   "backfill": {
     "complete": false,
-    "offset": 24800,
-    "since": "2025-04-22",
-    "until": "2025-10-19"
+    "offset": 1000,
+    "since": "2025-10-19",
+    "until": "2026-04-17"
   },
   "schema_version": 1
 }
