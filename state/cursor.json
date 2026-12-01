@@ -1,7 +1,7 @@
 {
   "backfill": {
     "complete": false,
-    "offset": 3500,
+    "offset": 6000,
     "since": "2025-10-19",
     "until": "2026-04-17"
   },
