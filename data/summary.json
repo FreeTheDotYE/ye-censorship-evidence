@@ -1,18 +1,18 @@
 {
-  "anomaly_count": 227997,
-  "confirmed_count": 111,
+  "anomaly_count": 230683,
+  "confirmed_count": 112,
   "earliest_event_day": "2017-02-09",
-  "event_count": 227997,
-  "failure_count": 1246,
-  "latest_event_day": "2026-12-03",
+  "event_count": 230683,
+  "failure_count": 1248,
+  "latest_event_day": "2026-12-04",
   "schema_version": 1,
   "scope": {
     "probe_cc": "YE",
     "source": "OONI"
   },
   "source_summary_variant_count": 5,
-  "unique_input_domains": 3145,
-  "unique_measurement_count": 227992,
+  "unique_input_domains": 3151,
+  "unique_measurement_count": 230678,
   "unique_probe_asns": 7,
   "unique_test_names": 14
 }
